@@ -1,0 +1,82 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+body{background:#05051f;color:#fff;line-height:1.8;overflow-x:hidden}
+html{scroll-behavior:smooth}
+
+.particles{
+position:fixed;inset:0;
+background:
+radial-gradient(circle at 20% 20%,rgba(159,92,255,.2),transparent 20%),
+radial-gradient(circle at 80% 30%,rgba(159,92,255,.15),transparent 25%),
+radial-gradient(circle at 50% 80%,rgba(159,92,255,.2),transparent 20%);
+z-index:-1;
+}
+
+.navbar{
+display:flex;justify-content:space-between;align-items:center;
+padding:25px 8%;position:sticky;top:0;
+background:rgba(5,5,31,.85);backdrop-filter:blur(10px);
+border-bottom:1px solid rgba(255,255,255,.1)
+}
+
+.logo{font-size:2rem;font-weight:700;color:#9f5cff;text-shadow:0 0 20px #9f5cff}
+.navbar ul{display:flex;gap:30px;list-style:none}
+.navbar a{text-decoration:none;color:#fff}
+.navbar a:hover{color:#9f5cff}
+
+.hero{
+min-height:100vh;display:flex;flex-direction:column;
+justify-content:center;align-items:center;text-align:center;padding:40px
+}
+.hero h1{
+font-size:5rem;color:#9f5cff;
+text-shadow:0 0 20px #9f5cff,0 0 40px #9f5cff;
+}
+.hero p{max-width:800px;font-size:1.2rem;color:#ddd}
+
+.section{padding:100px 10%}
+.section h2{
+text-align:center;color:#9f5cff;
+font-size:3rem;margin-bottom:30px
+}
+.section p{max-width:1000px;margin:20px auto;color:#ddd}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;margin-top:40px
+}
+
+.card{
+background:rgba(255,255,255,.05);
+border:1px solid rgba(159,92,255,.3);
+border-radius:20px;
+padding:25px;
+backdrop-filter:blur(12px);
+transition:.4s;
+}
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px rgba(159,92,255,.8);
+}
+
+.timeline{max-width:900px;margin:auto}
+.event{
+padding:20px;margin:20px 0;
+background:rgba(255,255,255,.05);
+border-left:4px solid #9f5cff;
+border-radius:12px
+}
+.event span{display:block;color:#9f5cff;font-weight:bold}
+
+footer{
+padding:40px;text-align:center;
+border-top:1px solid rgba(255,255,255,.1);
+color:#aaa
+}
+
+@media(max-width:768px){
+.navbar{flex-direction:column;gap:15px}
+.navbar ul{flex-wrap:wrap;justify-content:center}
+.hero h1{font-size:3rem}
+.section h2{font-size:2.2rem}
+}

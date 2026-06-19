@@ -1,0 +1,134 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+body{background:#05051f;color:#fff;overflow-x:hidden}
+html{scroll-behavior:smooth}
+
+.particles{
+position:fixed;inset:0;z-index:-1;
+background:
+radial-gradient(circle at 20% 20%,rgba(159,92,255,.15),transparent 20%),
+radial-gradient(circle at 80% 30%,rgba(159,92,255,.15),transparent 25%),
+radial-gradient(circle at 50% 80%,rgba(159,92,255,.15),transparent 20%);
+}
+
+.navbar{
+display:flex;justify-content:space-between;align-items:center;
+padding:25px 8%;border-bottom:1px solid rgba(255,255,255,.1)
+}
+
+.logo{font-size:2rem;color:#9f5cff;font-weight:700}
+
+.navbar ul{display:flex;gap:25px;list-style:none}
+.navbar a{text-decoration:none;color:white}
+
+.hero{
+height:80vh;display:flex;flex-direction:column;
+justify-content:center;align-items:center;text-align:center
+}
+
+.hero h1{
+font-size:6rem;color:#9f5cff;
+animation:glow 2s infinite alternate;
+}
+
+.hero p{max-width:700px;color:#ddd}
+
+@keyframes glow{
+from{text-shadow:0 0 10px #9f5cff}
+to{text-shadow:0 0 20px #9f5cff,0 0 50px #9f5cff}
+}
+
+.stats,.threats-section,.timeline,.chart-section{
+padding:100px 10%;
+}
+
+.counter-box{
+background:rgba(255,255,255,.05);
+padding:25px;border-radius:20px;
+text-align:center;
+margin-bottom:20px;
+}
+
+.counter{font-size:3rem;color:#9f5cff}
+
+.threats-section h2,.timeline h2,.chart-section h2{
+text-align:center;color:#9f5cff;margin-bottom:50px;font-size:2.5rem
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:rgba(255,255,255,.05);
+padding:25px;
+border-radius:20px;
+border:1px solid rgba(159,92,255,.3);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px rgba(159,92,255,.7);
+}
+
+.icon{
+font-size:4rem;
+margin-bottom:15px;
+animation:pulse 2s infinite;
+text-shadow:0 0 10px #9f5cff,0 0 40px #9f5cff;
+}
+
+@keyframes pulse{
+50%{transform:scale(1.15)}
+}
+
+.timeline-container{
+display:flex;flex-wrap:wrap;gap:20px;justify-content:center;
+}
+
+.event{
+padding:20px 30px;
+border-radius:15px;
+background:rgba(159,92,255,.15);
+border:1px solid #9f5cff;
+}
+
+.reveal{
+opacity:0;
+transform:translateY(60px);
+transition:.8s;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+.chart{max-width:900px;margin:auto}
+
+.chart-item{margin:30px 0}
+
+.chart-item span{display:block;margin-bottom:10px}
+
+.chart-bar{
+height:40px;border-radius:20px;
+display:flex;align-items:center;justify-content:flex-end;
+padding-right:15px;font-weight:bold;
+}
+
+.phishing{width:80%;background:#8f4fff}
+.malware{width:75%;background:#7c3aed}
+.ransomware{width:95%;background:#c026d3}
+.ddos{width:65%;background:#6366f1}
+
+footer{
+padding:30px;text-align:center;
+border-top:1px solid rgba(255,255,255,.1);
+}
+
+@media(max-width:768px){
+.hero h1{font-size:3rem}
+.navbar{flex-direction:column;gap:15px}
+}
